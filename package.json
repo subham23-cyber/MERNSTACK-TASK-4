@@ -1,0 +1,11 @@
+{
+  "name": "task-4-mern-auth",
+  "version": "1.0.0",
+  "description": "Task 4 - MERN Stack JWT Login & Signup System",
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend run dev",
+    "dev": "npm --prefix backend start"
+  }
+}
